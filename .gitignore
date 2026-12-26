@@ -1,0 +1,14 @@
+data/*
+!data/.gitkeep
+outputs/*
+!outputs/.gitkeep
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.env
+
+# Kept on this computer only
+PROGRESS.md
+*.twb
+*.twbr
+.DS_Store
